@@ -23,7 +23,7 @@
     "@primeuix/themes": "^2.0.3",
     "primevue": "^4.5.4",
     "vue": "^3.5.43",
-    "vue-i18n": "^11.4.14"
+    "vue-i18n": "^11.4.22"
   },
   "devDependencies": {
     "@types/node": "^26.1.2",
